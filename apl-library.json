@@ -1,20 +1,20 @@
 {
-  "name": "pytools",
-  "package": "pytools",
-  "version": "1.0.0",
-  "title": "مكتبة pytools — مكتبة pytools للغة APL للغة APL",
-  "description": "مكتبة pytools للغة APL. كلمات عربية للغة APL تلف حزمة pytools.",
-  "entry": "pytools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytools"
+ "name": "pytools",
+ "package": "pytools",
+ "version": "1.0.0",
+ "title": "مكتبة pytools للغة APL",
+ "description": "مكتبة pytools للغة APL. كلمات عربية للغة APL تلف حزمة pytools.",
+ "entry": "pytools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytools"
 }
